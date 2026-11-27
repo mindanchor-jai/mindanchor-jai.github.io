@@ -300,6 +300,71 @@
     display:flex; align-items:center; justify-content:center; position:relative;
   }
 
+  /* HERO ACTIONS */
+  .hero-actions{display:flex; align-items:center; gap:30px; margin-top:38px; flex-wrap:wrap;}
+  .hero .hero-actions .btn{margin-top:0;}
+
+  /* GUIDANCE STEP NUMBERS */
+  .guidance-step{font-family:var(--serif); font-size:15px; color:var(--gold-400); letter-spacing:0.06em; margin-bottom:8px;}
+
+  /* CHAPTER BAND */
+  .chapter{padding:96px 0 0; text-align:center;}
+  .chapter .eyebrow{justify-content:center;}
+  .chapter .eyebrow::before{content:""; flex:1; max-width:120px; height:1px; background:linear-gradient(270deg,var(--gold-600),transparent);}
+  .chapter h2{font-size:36px; max-width:24ch; margin:0 auto;}
+  .chapter p{margin:16px auto 0; max-width:58ch; font-size:16px;}
+
+  /* SERVICES: ENTRY, PROCESS, NOTICE */
+  .svc-entry{margin-top:18px; font-size:14px; color:var(--muted-soft);}
+  .svc-entry a{color:var(--gold-300); border-bottom:1px solid var(--line); transition:color .2s ease, border-color .2s ease;}
+  .svc-entry a:hover{color:var(--gold-400); border-color:var(--gold-400);}
+  .svc-process-head{margin-top:80px; padding-top:44px; border-top:1px solid var(--line-soft);}
+  .svc-process-head h3{font-size:26px;}
+  .svc-process{display:grid; grid-template-columns:repeat(3,1fr); margin-top:30px;}
+  .svc-step{padding:0 26px; border-left:1px solid var(--line-soft);}
+  .svc-step:first-child{border-left:none; padding-left:0;}
+  .svc-step-num{font-family:var(--serif); font-size:15px; color:var(--gold-400); letter-spacing:0.06em; margin-bottom:8px;}
+  .svc-step h4{font-family:var(--serif); font-weight:500; font-size:20px; color:var(--ivory); margin-bottom:10px;}
+  .svc-step p{font-size:14px; max-width:34ch;}
+  .svc-notice{max-width:68ch; margin:56px auto 0; padding:28px 32px; border:1px solid var(--line); background:rgba(211,172,92,0.05); text-align:center;}
+  .svc-notice strong{display:block; font-family:var(--serif); font-weight:500; font-size:22px; color:var(--ivory); margin-bottom:10px;}
+  .svc-notice p{font-size:15px;}
+  .svc-notice .svc-scope{margin-top:12px; font-size:13px; font-style:italic; color:var(--muted-soft);}
+  .svc-notice + .svc-cta{margin-top:36px;}
+
+  /* HERO SUB EMPHASIS */
+  .hero p.hero-sub{color:#b4bdcf; max-width:50ch;}
+
+  /* IS / IS NOT */
+  .isnot{display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:30px; max-width:46ch;}
+  .isnot h4{font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-400); font-weight:600; margin-bottom:12px;}
+  .isnot ul{list-style:none; display:flex; flex-direction:column; gap:8px;}
+  .isnot li{font-size:14px; color:var(--muted); padding-left:16px; position:relative; line-height:1.45;}
+  .isnot .is li::before{content:"—"; position:absolute; left:0; color:var(--gold-600);}
+  .isnot .not li::before{content:"×"; position:absolute; left:1px; color:var(--muted-soft);}
+  .isnot .not li{color:var(--muted-soft);}
+
+  /* ACCESS LABELS ON GUIDANCE CARDS */
+  .guidance-step{display:flex; align-items:center; gap:10px;}
+  .access{font-family:var(--sans); font-size:10px; letter-spacing:0.16em; text-transform:uppercase; font-weight:600; padding:3px 8px; border:1px solid var(--line); color:var(--gold-300);}
+  .access.enquiry{color:var(--ivory); border-color:var(--gold-600); background:rgba(211,172,92,0.10);}
+
+  /* ENGAGEMENT LADDER */
+  .ladder{margin-bottom:64px;}
+  .ladder-groups{display:grid; grid-template-columns:1fr 1fr 4fr; gap:10px; margin-bottom:10px;}
+  .ladder-groups div{font-size:10.5px; letter-spacing:0.16em; text-transform:uppercase; font-weight:600; color:var(--gold-400); padding-bottom:8px; border-bottom:1px solid var(--gold-600);}
+  .ladder-groups div.free{color:var(--muted); border-color:var(--line);}
+  .ladder-steps{display:grid; grid-template-columns:repeat(6,1fr); gap:10px; align-items:end;}
+  .rung{display:block; border:1px solid var(--line-soft); background:rgba(17,26,48,0.55); padding:14px 14px 16px; transition:border-color .2s ease;}
+  a.rung:hover{border-color:var(--gold-600);}
+  .rung .n{font-family:var(--serif); font-size:26px; color:var(--gold-300); line-height:1;}
+  .rung .t{display:block; margin-top:10px; font-size:13px; color:var(--ivory); line-height:1.3;}
+  .rung .s{display:block; margin-top:6px; font-size:11.5px; color:var(--muted-soft);}
+  .rung.r0{min-height:96px;} .rung.r1{min-height:110px;} .rung.r2{min-height:124px;}
+  .rung.r3{min-height:138px;} .rung.r4{min-height:152px;} .rung.r5{min-height:166px; border-color:var(--gold-600);}
+  .rung .m{display:none;}
+  .ladder-caption{margin-top:16px; font-size:13.5px; color:var(--muted-soft);}
+
   /* FOOTER */
   footer{padding:80px 0 34px; border-top:1px solid var(--line-soft);}
   .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:50px;}
@@ -329,6 +394,18 @@
     .footer-grid{grid-template-columns:1fr 1fr; row-gap:40px;}
     .wb-books{height:auto; flex-wrap:wrap;}
     .pod-grid{gap:36px;}
+    .chapter{padding:70px 0 0;}
+    .svc-process{grid-template-columns:1fr; row-gap:30px;}
+    .svc-step{border-left:none; padding-left:0; border-top:1px solid var(--line-soft); padding-top:26px;}
+    .svc-step:first-child{border-top:none; padding-top:0;}
+    .ladder-groups{display:none;}
+    .rung .m{display:block; margin-top:8px; font-size:9.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold-400); font-weight:600;}
+    .ladder-steps{grid-template-columns:repeat(3,1fr); align-items:stretch;}
+    .rung.r0,.rung.r1,.rung.r2,.rung.r3,.rung.r4,.rung.r5{min-height:0;}
+  }
+  @media (max-width:600px){
+    .isnot{grid-template-columns:1fr; gap:22px;}
+    .ladder-steps{grid-template-columns:1fr 1fr;}
   }
   @media (max-width:600px){
     .news-fields{flex-direction:column;}
@@ -382,12 +459,17 @@
     </svg>
     <div class="hero-inner">
       <div>
-        <div class="hero-tag">Ideas · Patterns · Perspective · Reflection</div>
+        <div class="hero-tag">An independent institution for clearer observation</div>
         <h1>Happening Beneath the <em>Surface.</em></h1>
-        <p>Mind Anchor explores the patterns behind how we think, feel, react, decide, and understand the world around us.</p>
-        <a href="https://mindanchor-jai.github.io/MAArticle.html" target="_blank" rel="noopener" class="btn">Explore Mind Anchor
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
+        <p class="hero-sub">Mind Anchor studies the invisible patterns behind how people think, feel, react and decide. It publishes what it finds openly, and works with individuals and organisations when deeper involvement is needed.</p>
+        <div class="hero-actions">
+          <a href="https://mindanchors.com/MAArticle.html" target="_blank" rel="noopener" class="btn">Explore Mind Anchor
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#guidance" class="btn-ghost">Where to begin
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
       </div>
       <div class="hero-visual"><img class="img-fit" src="hero-visuals.png" alt="Mind Anchor — atmospheric hero artwork"></div>
     </div>
@@ -401,7 +483,25 @@
       <div class="about-left">
         <div class="eyebrow">What is Mind Anchor?</div>
         <h2>Not everything that shapes us is visible.</h2>
-        <p>Mind Anchor is an independent thinking and reflection platform exploring the patterns beneath how we think, feel, react, decide, and make sense of everyday experience.</p>
+        <p>Mind Anchor is an independent institution for clearer observation. Its articles, frameworks, workbooks, podcast and weekly newsletter make the patterns beneath everyday experience visible, and all of it is open to everyone.</p>
+        <div class="isnot">
+          <div class="is">
+            <h4>Mind Anchor is</h4>
+            <ul>
+              <li>A way to observe more clearly</li>
+              <li>An open body of knowledge</li>
+              <li>Selective professional support</li>
+            </ul>
+          </div>
+          <div class="not">
+            <h4>Mind Anchor is not</h4>
+            <ul>
+              <li>Therapy or counselling</li>
+              <li>Motivational content</li>
+              <li>A promise of quick answers</li>
+            </ul>
+          </div>
+        </div>
       </div>
       <div class="principles">
         <div class="principle">
@@ -436,10 +536,11 @@
     <div class="wrap reveal">
       <div class="guidance-head">
         <h2>Where Would You Like to Begin?</h2>
-        <p>Choose a starting point based on what you are looking for.</p>
+        <p>Most people begin with the open knowledge. Professional support is available when independent learning is no longer enough.</p>
       </div>
       <div class="guidance-grid">
         <div class="guidance-card">
+          <div class="guidance-step">01 <span class="access">Free</span></div>
           <h3>Explore Knowledge</h3>
           <p>Read articles that examine the patterns behind human experience, behaviour, and decisions.</p>
           <a href="#articles" class="btn-ghost">Explore Articles
@@ -447,23 +548,26 @@
           </a>
         </div>
         <div class="guidance-card">
+          <div class="guidance-step">02 <span class="access">Free</span></div>
           <h3>Use Frameworks</h3>
-          <p>Explore structured tools to examine situations, recognise patterns, or assess a concept systematically.</p>
+          <p>Explore structured tools and weekly workbooks to examine situations, recognise patterns, or assess a concept systematically.</p>
           <a href="#framework" class="btn-ghost">Explore Frameworks
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
         </div>
         <div class="guidance-card">
-          <h3>Seek Professional Support</h3>
-          <p>Bring a specific situation, recurring problem, or decision for consideration of professional involvement.</p>
-          <a href="#services" class="btn-ghost">Explore Professional Services
+          <div class="guidance-step">03 <span class="access">Free</span></div>
+          <h3>Stay Connected</h3>
+          <p>Read previous editions of Anchored Intelligence and sign up to receive future weekly newsletters.</p>
+          <a href="#newsletter" class="btn-ghost">Explore Anchored Intelligence
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
         </div>
         <div class="guidance-card">
-          <h3>Stay Connected</h3>
-          <p>Read previous editions of Anchored Intelligence and sign up to receive future weekly newsletters.</p>
-          <a href="#newsletter" class="btn-ghost">Explore Anchored Intelligence
+          <div class="guidance-step">04 <span class="access enquiry">By enquiry</span></div>
+          <h3>Seek Professional Support</h3>
+          <p>Bring a specific situation, recurring problem, or decision. Mind Anchor reviews every enquiry and recommends the most appropriate next step.</p>
+          <a href="#services" class="btn-ghost">Explore Professional Services
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
         </div>
@@ -473,6 +577,15 @@
 
   <div class="wrap"><div class="divider"></div></div>
 
+  <!-- OPEN KNOWLEDGE (chapter band) -->
+  <section id="knowledge" class="chapter">
+    <div class="wrap reveal">
+      <div class="eyebrow">Part I · Open Knowledge</div>
+      <h2>Everything published here is free to read, use, and return to.</h2>
+      <p>Articles, frameworks, workbooks, the podcast and Anchored Intelligence form Mind Anchor's open archive. Begin anywhere; each one stands on its own.</p>
+    </div>
+  </section>
+
   <!-- ARTICLES -->
   <section id="articles">
     <div class="wrap feature reveal">
@@ -481,7 +594,7 @@
         <h2>Ideas worth looking beneath.</h2>
         <p>Exploring the patterns, reactions, and ideas that shape everyday human experience — looking beyond what happens to understand what may already be happening beneath it.</p>
         <div class="meta-line">For more such readings, explore <strong>Articles</strong>.</div>
-        <a href="https://mindanchor-jai.github.io/Articles/" target="_blank" rel="noopener" class="btn">Explore Articles
+        <a href="https://mindanchors.com/Articles/" target="_blank" rel="noopener" class="btn">Explore Articles
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
@@ -527,7 +640,7 @@
       <div class="feature-text">
         <div class="eyebrow">Framework Library</div>
         <h2>From complexity to something you can see.</h2>
-        <p>Frameworks developed by Mind Anchor to make complex patterns, perspectives, decisions, and human experiences easier to see, understand, and work with.</p>
+        <p>Frameworks developed by Mind Anchor to make complex patterns, perspectives, decisions, and human experiences easier to see, understand, and work with. Each framework is supported by practical toolkits for applying it to your own situations.</p>
         <a href="https://mindanchors.com/Framework/" target="_blank" rel="noopener" class="btn">Explore Framework Library
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
@@ -544,7 +657,7 @@
         <div class="eyebrow">Weekly Workbooks</div>
         <h2>Don't just understand the idea. Sit with it.</h2>
         <p>Short, structured reflections to help you observe what is happening, recognize the pattern, and understand it more clearly.</p>
-        <a href="https://mindanchor-jai.github.io/Forms/index.html" target="_blank" rel="noopener" class="btn">Explore Weekly Workbooks
+        <a href="https://mindanchors.com/Forms/index.html" target="_blank" rel="noopener" class="btn">Explore Weekly Workbooks
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
@@ -608,13 +721,56 @@
 
   <div class="wrap"><div class="divider"></div></div>
 
+  <!-- NEWSLETTER -->
+  <section id="newsletter">
+    <div class="wrap news-grid reveal">
+      <div class="news-left">
+        <div class="eyebrow">Anchored Intelligence</div>
+        <h2>Ideas to think with.</h2>
+        <div class="tagline">Invisible patterns shaping people, pressure, and performance.</div>
+        <form class="news-form" id="newsletter-form">
+          <div class="news-fields">
+            <input class="news-field" type="text" id="firstName" name="firstName" placeholder="First Name" required>
+            <input class="news-field" type="email" id="email" name="email" placeholder="Email Address" required>
+          </div>
+          <button type="submit" class="btn" id="sub-submit">Subscribe
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <div class="news-status" id="newsletter-message"></div>
+        </form>
+        <a href="https://mindanchors.com/Newsletters/" target="_blank" rel="noopener" class="btn-ghost news-explore">Explore Anchored Intelligence
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="news-visual"><img class="img-fit" src="newsletter-visuals.png" alt="Anchored Intelligence — editorial artwork"></div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
   <!-- SERVICES -->
   <section id="services">
     <div class="wrap reveal">
       <div class="svc-head">
-        <div class="eyebrow">Work with Mind Anchor</div>
+        <div class="eyebrow">Part II · Work with Mind Anchor</div>
         <h2>Deeper thinking, real-world application.</h2>
-        <p>Structured thinking and advisory support for navigating complex situations, understanding underlying patterns, and making clearer decisions.</p>
+        <p>When independent learning is no longer enough, Mind Anchor offers structured professional involvement for individuals, founders, leaders, and organisations working through complex situations and decisions.</p>
+      </div>
+      <div class="ladder" aria-label="Levels of engagement with Mind Anchor">
+        <div class="ladder-groups">
+          <div class="free">Free</div>
+          <div class="free">Direct purchase</div>
+          <div>By enquiry · reviewed before any engagement</div>
+        </div>
+        <div class="ladder-steps">
+          <a class="rung r0" href="#knowledge"><span class="n">0</span><span class="m">Free</span><span class="t">Open Knowledge</span><span class="s">Articles, workbooks, podcast, newsletter</span></a>
+          <a class="rung r1" href="https://mindanchors.com/Framework/" target="_blank" rel="noopener"><span class="n">1</span><span class="m">Direct purchase</span><span class="t">Framework Toolkits</span><span class="s">From the Framework Library</span></a>
+          <div class="rung r2"><span class="n">2</span><span class="m">By enquiry</span><span class="t">Strategic Reflection Review</span><span class="s">Written, no calls</span></div>
+          <div class="rung r3"><span class="n">3</span><span class="m">By enquiry</span><span class="t">Diagnostic Session</span><span class="s">First meeting with Jai</span></div>
+          <div class="rung r4"><span class="n">4</span><span class="m">By enquiry</span><span class="t">Advisory / Consulting</span><span class="s">One session</span></div>
+          <div class="rung r5"><span class="n">5</span><span class="m">By enquiry</span><span class="t">Coaching / Retainer</span><span class="s">Monthly, teams</span></div>
+        </div>
+        <p class="ladder-caption">Each level adds context and founder involvement. No one moves to the next level automatically; it happens only when the situation needs it.</p>
       </div>
       <div class="svc-grid">
         <div class="svc-tier">
@@ -646,24 +802,52 @@
           <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 10 6l4 8 3-5 3 11"/></svg></div>
           <div class="svc-tag">Tier 4</div>
           <h3>Advisory / Consulting</h3>
-          <p>Deeper, tailored support for founders, leaders, and organizations working through complex decisions, patterns, and challenges.</p>
+          <p>A dedicated advisory engagement for founders, leaders, and organisations, scoped around the specific situation or decision you bring.</p>
           <ul class="svc-deliverables">
             <li>Founder advisory</li>
             <li>Leadership advisory</li>
             <li>Organizational diagnosis</li>
           </ul>
+          <div class="svc-note">One session. Scope set by your enquiry.</div>
         </div>
         <div class="svc-tier">
           <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3-7-6-7-10a7 7 0 0 1 14 0c0 4-3 7-7 10Z"/><path d="M12 8v6"/></svg></div>
           <div class="svc-tag">Tier 5</div>
           <h3>Coaching / Retainer</h3>
-          <p>Ongoing, high-involvement support for sustained reflection, clearer decision-making, and continued work through evolving challenges.</p>
+          <p>Ongoing, high-involvement support for teams and groups working through evolving challenges, decisions, and patterns together.</p>
           <ul class="svc-deliverables">
-            <li>Monthly / quarterly</li>
+            <li>Monthly engagement</li>
+            <li>Teams and groups</li>
             <li>Ongoing advisory</li>
             <li>Highest founder involvement</li>
           </ul>
         </div>
+      </div>
+      <div class="svc-process-head">
+        <div class="eyebrow">How engagement works</div>
+        <h3>Every engagement begins with an enquiry, and a decision.</h3>
+      </div>
+      <div class="svc-process">
+        <div class="svc-step">
+          <div class="svc-step-num">01</div>
+          <h4>Submit an enquiry</h4>
+          <p>Describe the situation, decision, or pattern you want to understand through the enquiry form.</p>
+        </div>
+        <div class="svc-step">
+          <div class="svc-step-num">02</div>
+          <h4>Mind Anchor reviews it</h4>
+          <p>Every submission is read and considered against the situation, the need, and the scope of Mind Anchor's work.</p>
+        </div>
+        <div class="svc-step">
+          <div class="svc-step-num">03</div>
+          <h4>You receive a response</h4>
+          <p>This may be a recommendation from existing knowledge, a request for more information, or a proposed engagement with its scope and fee.</p>
+        </div>
+      </div>
+      <div class="svc-notice">
+        <strong>An enquiry is not an engagement.</strong>
+        <p>Completing the enquiry form does not mean a paid engagement will follow. Mind Anchor reviews every submission and decides whether professional involvement is genuinely needed, or whether existing knowledge will serve you better.</p>
+        <p class="svc-scope">Mind Anchor's work is reflective and strategic. It is not therapy, counselling, or clinical diagnosis.</p>
       </div>
       <div class="svc-cta">
         <a href="https://mindanchors.com/Enquiry/" target="_blank" rel="noopener" class="btn" id="enquire-link">Enquire / Work With Mind Anchor
@@ -693,33 +877,6 @@
     </div>
   </section>
 
-  <div class="wrap"><div class="divider"></div></div>
-
-  <!-- NEWSLETTER -->
-  <section id="newsletter">
-    <div class="wrap news-grid reveal">
-      <div class="news-left">
-        <div class="eyebrow">Anchored Intelligence</div>
-        <h2>Ideas to think with.</h2>
-        <div class="tagline">Invisible patterns shaping people, pressure, and performance.</div>
-        <form class="news-form" id="newsletter-form">
-          <div class="news-fields">
-            <input class="news-field" type="text" id="firstName" name="firstName" placeholder="First Name" required>
-            <input class="news-field" type="email" id="email" name="email" placeholder="Email Address" required>
-          </div>
-          <button type="submit" class="btn" id="sub-submit">Subscribe
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </button>
-          <div class="news-status" id="newsletter-message"></div>
-        </form>
-        <a href="https://mindanchor-jai.github.io/Newsletters/" target="_blank" rel="noopener" class="btn-ghost news-explore">Explore Anchored Intelligence
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
-      <div class="news-visual"><img class="img-fit" src="newsletter-visuals.png" alt="Anchored Intelligence — editorial artwork"></div>
-    </div>
-  </section>
-
 </main>
 
 <footer>
@@ -727,14 +884,15 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">Mind.Anchor</div>
-        <p style="max-width:34ch; font-size:14.5px;">A reflection and self-understanding platform exploring the patterns behind how we think, feel, react, and decide.</p>
+        <div class="hero-tag" style="margin-bottom:14px; font-size:11px;">Ideas · Patterns · Perspective · Reflection</div>
+        <p style="max-width:34ch; font-size:14.5px;">An independent institution exploring the patterns behind how we think, feel, react, and decide.</p>
       </div>
       <div class="footer-col">
         <h4>Explore</h4>
         <ul>
-          <li><a href="https://mindanchor-jai.github.io/Articles/" target="_blank" rel="noopener">Articles</a></li>
-          <li><a href="https://mindanchor-jai.github.io/Framework/Library.html" target="_blank" rel="noopener">Framework Library</a></li>
-          <li><a href="https://mindanchor-jai.github.io/Forms/index.html" target="_blank" rel="noopener">Weekly Workbooks</a></li>
+          <li><a href="https://mindanchors.com/Articles/" target="_blank" rel="noopener">Articles</a></li>
+          <li><a href="https://mindanchors.com/Framework/" target="_blank" rel="noopener">Framework Library</a></li>
+          <li><a href="https://mindanchors.com/Forms/index.html" target="_blank" rel="noopener">Weekly Workbooks</a></li>
           <li><a href="https://open.spotify.com/show/71PbRvkzViXHC6QlTNsN4w" target="_blank" rel="noopener">Podcast</a></li>
         </ul>
       </div>
