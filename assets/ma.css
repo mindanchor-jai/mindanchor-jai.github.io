@@ -19,7 +19,9 @@ body{overflow-x:clip}
 
 .ma-top{position:fixed;top:0;left:0;right:0;width:100%;z-index:9990;background:rgba(11,18,56,.96);backdrop-filter:blur(6px);color:#F5EFE0;border-bottom:1px solid rgba(226,184,78,.25);font:15px/1.5 Figtree,system-ui,sans-serif}
 .ma-top .ma-in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:24px;padding:10px max(5vw,16px)}
-.ma-top .ma-nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.ma-top .ma-nav{display:flex;align-items:center;gap:22px;margin-left:auto;flex-wrap:nowrap;white-space:nowrap}
+.ma-top .ma-lock{flex-shrink:0}.ma-top .ma-wm{white-space:nowrap}
+@media(min-width:961px) and (max-width:1180px){.ma-top .ma-nav{gap:14px;font-size:14px}.ma-top .ma-wm{font-size:16px;letter-spacing:.16em}}
 .ma-top .ma-nav a{color:#F5EFE0;text-decoration:none;opacity:.85;position:relative}
 .ma-nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:1px;background:#E2B84E;transition:right .25s}
 .ma-top .ma-nav a:hover,.ma-top .ma-nav a[aria-current]{opacity:1;color:#E2B84E}
