@@ -18,7 +18,7 @@
   var FOOT=[
     ['Knowledge',[['Topics and Episodes','/#topics'],['Articles','/Articles/'],['Frameworks','/Framework/'],['Workbooks and Self-checks','/Forms/'],['Newsletter','/Newsletters/']]],
     ['Follow',[['Instagram','https://www.instagram.com/mind.anchor_jai/'],['LinkedIn','https://www.linkedin.com/in/jainakra'],['YouTube','https://www.youtube.com/@MindAnchor_Jai'],['X','https://x.com/MindAnchor_Jai'],['Spotify','https://open.spotify.com/show/4EY61ZqClzejM2TSEPNyN9']]],
-    ['Mind Anchor',[['Work with Mind Anchor','/Enquiry/'],['Privacy notice','/privacy/'],['Terms','/terms/'],['Refund and cancellation policy','/refunds/']]]
+    ['Mind Anchor',[['Work with Mind Anchor','/Enquiry/'],['Contact','/Enquiry/#contact'],['Privacy notice','/privacy/'],['Terms','/terms/'],['Refund and cancellation policy','/refunds/']]]
   ];
   var EMBLEM='/assets/emblem.svg';
   var path=location.pathname;
