@@ -20,19 +20,22 @@
     ['Follow',[['Instagram','https://www.instagram.com/mind.anchor_jai/'],['LinkedIn','https://www.linkedin.com/in/jainakra'],['YouTube','https://www.youtube.com/@MindAnchor_Jai'],['X','https://x.com/MindAnchor_Jai'],['Spotify','https://open.spotify.com/show/4EY61ZqClzejM2TSEPNyN9']]],
     ['Mind Anchor',[['Work with Mind Anchor','/Enquiry/'],['Contact','/Enquiry/#contact'],['Privacy notice','/privacy/'],['Terms','/terms/'],['Refund and cancellation policy','/refunds/'],['Delivery policy','/delivery/']]]
   ];
-  var EMBLEM='/assets/emblem.svg';
+  var BASE=window.MA_BASE||'/';   /* a preview copy can set MA_BASE; the live site uses / */
+  var EMBLEM=BASE+'assets/emblem.svg';
   var path=location.pathname;
   function cur(href){return href.charAt(0)==='/'&&href.length>1&&href.indexOf('#')<0&&path.indexOf(href)===0?' aria-current="page"':''}
+  function rel(href){return href.charAt(0)==='/'?BASE+href.slice(1):href}
   function ext(href){return /^https?:/.test(href)?' target="_blank" rel="noopener"':''}
 
   var h=document.getElementById('ma-header');
+  if(!h&&document.body&&!document.querySelector('.ma-top')){h=document.createElement('div');h.id='ma-header';document.body.insertBefore(h,document.body.firstChild)}
   if(h){
-    h.outerHTML='<header class="ma-top"><div class="ma-in">'+
-      '<a class="ma-lock" href="/" aria-label="Mind Anchor, home"><img src="'+EMBLEM+'" alt=""><span class="ma-wm">MIND ANCHOR</span></a>'+
+    h.outerHTML='<div class="ma-spacer" aria-hidden="true"></div><div class="ma-top" role="banner"><div class="ma-in">'+
+      '<a class="ma-lock" href="'+BASE+'" aria-label="Mind Anchor, home"><img src="'+EMBLEM+'" alt=""><span class="ma-wm">MIND ANCHOR</span></a>'+
       '<button class="ma-menu" type="button" aria-expanded="false" aria-controls="ma-nav">Menu</button>'+
-      '<nav class="ma-nav" id="ma-nav" aria-label="Main">'+
-      NAV.map(function(n){return '<a href="'+n[1]+'"'+cur(n[1])+ext(n[1])+'>'+n[0]+'</a>'}).join('')+
-      '<a class="ma-cta" href="'+CTA[1]+'"'+cur(CTA[1])+'>'+CTA[0]+'</a></nav></div><div class="ma-prog"></div></header>';
+      '<div class="ma-nav" id="ma-nav" role="navigation" aria-label="Main">'+
+      NAV.map(function(n){return '<a href="'+rel(n[1])+'"'+cur(n[1])+ext(n[1])+'>'+n[0]+'</a>'}).join('')+
+      '<a class="ma-cta" href="'+rel(CTA[1])+'"'+cur(CTA[1])+'>'+CTA[0]+'</a></div></div><div class="ma-prog"></div></div>';
     var btn=document.querySelector('.ma-menu'),nav=document.getElementById('ma-nav');
     btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
     nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
@@ -41,11 +44,12 @@
   }
 
   var f=document.getElementById('ma-footer');
+  if(!f&&document.body&&!document.querySelector('.ma-foot')){f=document.createElement('div');f.id='ma-footer';document.body.appendChild(f)}
   if(f){
-    f.outerHTML='<footer class="ma-foot"><div class="ma-in">'+
+    f.outerHTML='<div class="ma-foot" role="contentinfo"><div class="ma-in">'+
       '<div class="ma-stack"><img src="'+EMBLEM+'" alt="Mind Anchor emblem"><span class="ma-wm">MIND ANCHOR</span><span class="ma-tagline">See the pattern. Choose the path.</span></div>'+
-      FOOT.map(function(c){return '<div><h4>'+c[0]+'</h4>'+c[1].map(function(l){return '<a href="'+l[1]+'"'+ext(l[1])+'>'+l[0]+'</a>'}).join('')+'</div>'}).join('')+
-      '<div class="ma-base"><span>© '+new Date().getFullYear()+' Mind Anchor · Lucknow, India</span><span>Patterns, not therapy or diagnosis.</span></div></div></footer>';
+      FOOT.map(function(c){return '<div><h4>'+c[0]+'</h4>'+c[1].map(function(l){return '<a href="'+rel(l[1])+'"'+ext(l[1])+'>'+l[0]+'</a>'}).join('')+'</div>'}).join('')+
+      '<div class="ma-base"><span>© '+new Date().getFullYear()+' Mind Anchor · Lucknow, India</span><span>Patterns, not therapy or diagnosis.</span></div></div></div>';
   }
 
   /* reveal on scroll and count-up, for any page that uses class rv / data-count */
