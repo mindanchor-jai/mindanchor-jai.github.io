@@ -200,7 +200,7 @@ img{display:block;max-width:100%}
       <h2>Changing who holds power does not remove the hierarchy.</h2>
       <p>Replacing the person so often leaves the pattern intact. This week's Episode looks at why, and at what to examine instead: the arrangement itself.</p>
       <div class="mirror"><small>The Mirror question</small><p class="q">Where are you waiting for a new person to fix something the arrangement itself keeps producing?</p></div>
-      <div class="wlinks"><a href="/Articles/">Read the Episode</a><a href="#selfcheck">Self-check · 2 min</a><a href="#workbook">Workbook · 20 min</a><a href="#podcast">Listen</a></div>
+      <div class="wlinks"><a href="/Articles/">Read the Episode</a><a href="#selfcheck">Self-check · 2 min</a><a href="/Forms/T07/E01/workbook/">Workbook · 20 min</a><a href="#podcast">Listen</a></div>
       <p class="sample">Sample text, to show how the week's Episode will appear once T07 restarts.</p>
     </div>
   </div>
@@ -298,6 +298,18 @@ img{display:block;max-width:100%}
 .gauge{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:6px 0 16px}
 .gauge span{height:8px;background:rgba(245,239,224,.15)}
 .gauge span.on{background:var(--gold)}
+.scback{background:none;border:0;color:var(--ivory);opacity:.7;font:600 13px Figtree,sans-serif;cursor:pointer;margin-top:14px;padding:0;align-self:flex-start}
+.scback[disabled]{visibility:hidden}
+.opts button[aria-pressed=true]{background:var(--gold);color:var(--navy)}
+.stmt:focus,.band-name:focus{outline:none}
+.gauge-l{display:grid;grid-template-columns:repeat(3,1fr);font-size:11px;opacity:.7;margin:-10px 0 14px}
+.gauge-l span:nth-child(2){text-align:center}.gauge-l span:last-child{text-align:right}
+.scobs{border-left:3px solid var(--gold);padding:2px 0 2px 14px;margin:4px 0 16px}
+.scobs small{display:block;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.scobs p{font-family:"Young Serif",Georgia,serif;font-size:18px;line-height:1.3;margin:0}
+.sctot{margin-top:14px;font-size:13px}
+.sctot .why{display:block;opacity:.6;margin-top:2px}
+.sclink{background:none;border:0;padding:0;color:var(--gold);font:600 13px Figtree,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .sc .small{font-size:12px;opacity:.6;margin-top:auto;padding-top:16px}
 .wb{background:var(--paper);color:var(--ink);padding:clamp(22px,3vw,34px);position:relative;box-shadow:14px 14px 0 rgba(226,184,78,.9);display:flex;flex-direction:column}
 .wb h3{color:var(--navy);margin:8px 0 6px}
@@ -321,23 +333,28 @@ img{display:block;max-width:100%}
       <div><b>Workbook</b></div><div>15–25 minutes</div><div>Write about your own situation, step by step</div><div>Your own case, separated and named; one thing to watch for</div>
     </div>
     <div class="apply2">
-      <div class="sc rv" id="selfcheck">
-        <span class="eyebrow g">Self-check · try it now</span>
-        <h3>How strongly does this pattern run in your decisions?</h3>
-        <p class="meta">Five statements · about two minutes · no name needed · nothing is stored in this preview</p>
+      <div class="sc rv" id="selfcheck" data-src="/assets/T07/E01/selfcheck.json" aria-live="polite">
+        <span class="eyebrow g" id="sc-ep">Self-check · this week's Episode</span>
+        <h3 id="sc-title">How strongly does this pattern run in your decisions?</h3>
+        <p class="meta">Five statements · about two minutes · no name needed · nothing is stored unless you choose</p>
         <div class="bar"><i id="scbar"></i></div>
         <div id="scq">
-          <p class="stmt" id="scs"></p>
-          <div class="opts" id="sco"><button>Rarely</button><button>Sometimes</button><button>Often</button><button>Almost always</button></div>
+          <p class="stmt" id="scs" tabindex="-1">Loading this week's Self-check…</p>
+          <div class="opts" id="sco" role="group" aria-label="How often"></div>
+          <button class="scback" id="scback" type="button">← Previous statement</button>
         </div>
-        <div class="result" id="scr" aria-live="polite">
+        <div class="result" id="scr">
           <span class="eyebrow g">Your reading</span>
-          <p class="band-name" id="scn"></p>
+          <p class="band-name" id="scn" tabindex="-1"></p>
           <div class="gauge" id="scg"><span></span><span></span><span></span></div>
+          <div class="gauge-l" id="scgl"></div>
           <p id="sct"></p>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn gold" href="#workbook">Continue in the Workbook</a><button class="btn line" id="scagain">Start again</button></div>
+          <div class="scobs"><small>One thing to observe this week</small><p id="sco2"></p></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px"><a class="btn gold" id="scnext" href="#workbook">Continue in the Workbook</a><button class="btn line" id="scagain" type="button">Start again</button></div>
+          <div class="sctot" id="sctot" hidden><button class="sclink" id="sctbtn" type="button">Add my answers to the anonymous totals</button> <span id="sctst"></span><span class="why">Numbers only: no name, email or device details. Optional.</span></div>
         </div>
-        <p class="small">A reflection aid, not a test or a diagnosis.</p>
+        <p class="small">A reflection aid, not a test or a diagnosis, and not scientifically validated. It describes where to look, not who you are.</p>
+        <noscript><p class="small">The Self-check needs JavaScript switched on.</p></noscript>
       </div>
       <div class="wb rv d1" id="workbook">
         <span class="eyebrow">Weekly Workbook · preview</span>
@@ -348,7 +365,7 @@ img{display:block;max-width:100%}
           <li><b>Separate the occupant from the arrangement.</b> What belongs to the person, and what belongs to the rules, habits and incentives around them?<div class="lines"></div></li>
           <li><b>Name one thing to watch for this week.</b><div class="lines"></div></li>
         </ol>
-        <div style="margin-top:auto;padding-top:14px"><a class="btn navy" href="/Forms/">Open the Workbook</a></div>
+        <div style="margin-top:auto;padding-top:14px"><a class="btn navy" href="/Forms/T07/E01/workbook/">Open the Workbook</a></div>
       </div>
     </div>
   </div>
@@ -508,7 +525,7 @@ img{display:block;max-width:100%}
   /* Topics shelf and Episode list (sample data; the live site will read this from the Topic pages) */
   var topics=[
     {c:'T07',n:'The Occupant–Relationship Distinction',s:'Current',eps:[
-      {t:'Changing who holds power does not remove the hierarchy',m:'A new manager arrives; six months later the meetings feel the same.',st:'live'},
+      {t:'Changing who holds power does not remove the hierarchy',m:'A new manager arrives; six months later the meetings feel the same.',st:'live',sc:'/assets/T07/E01/selfcheck.json',wb:'/Forms/T07/E01/workbook/'},
       {t:'Redistribution or structural correction?',m:'Next Monday',st:'soon'},
       {t:'Episode 3',m:'Coming',st:'soon'},
       {t:'Episode 4',m:'Coming',st:'soon'}]},
@@ -519,28 +536,61 @@ img{display:block;max-width:100%}
     {c:'T02',n:'The Identity that was Edited',s:'Complete'},
     {c:'T01',n:'Cost of Greatness',s:'Complete'}];
   var shelf=document.getElementById('shelf'),panel=document.getElementById('tpanel');
-  function chips(live){return live?'<div class="chips"><a href="/Articles/">Read</a><a href="#selfcheck">Self-check</a><a href="#workbook">Workbook</a><a href="#podcast">Podcast</a><a href="#newsletter">Newsletter issue</a></div>':''}
+  function chips(e,k){if(!e.sc)return '';return '<div class="chips"><a href="/Articles/">Read</a><a href="#selfcheck" data-sc="'+e.sc+'" data-lab="'+t0.c+' · Episode '+(k+1)+'">Self-check</a><a href="'+e.wb+'">Workbook</a><a href="#podcast">Podcast</a><a href="#newsletter">Newsletter issue</a></div>'}
+  var t0;
+  panel.addEventListener('click',function(ev){var a=ev.target.closest('[data-sc]');if(!a)return;ev.preventDefault();window.MA_selfcheck(a.dataset.sc,a.dataset.lab)});
   function show(i){
-    var t=topics[i];
+    var t=topics[i];t0=t;
     shelf.querySelectorAll('.tcard').forEach(function(b,j){b.setAttribute('aria-pressed',j===i)});
-    var list=t.eps?t.eps.map(function(e,k){return '<li class="ep '+e.st+'"><span class="dot">E'+(k+1)+'</span><div><div class="t">'+e.t+'</div><p class="m">'+(e.st==='live'?'This week · ':'')+e.m+'</p>'+chips(e.st==='live')+'</div></li>'}).join('')
+    var list=t.eps?t.eps.map(function(e,k){return '<li class="ep '+e.st+'"><span class="dot">E'+(k+1)+'</span><div><div class="t">'+e.t+'</div><p class="m">'+(e.st==='live'?'This week · ':'')+e.m+'</p>'+chips(e,k)+'</div></li>'}).join('')
       :'<li class="ep done"><span class="dot">✓</span><div><div class="t">All Episodes of this Topic</div><p class="m">The full set of Episodes, with their Workbooks and Self-checks, stays free to read.</p><div class="chips"><a href="/Articles/">Main article</a><a href="/Articles/">All Episodes</a><a href="/Forms/">Workbooks</a></div></div></li>';
     panel.innerHTML='<div class="intro"><span class="eyebrow">'+t.c+' · '+t.s+'</span><h3>'+t.n+'</h3><p>'+(t.eps?'The Topic running now. A new Episode is added every Monday; each one links to everything made from it that week.':'A completed Topic. Its argument, Episodes and exercises remain open.')+'</p><a class="more" href="/Articles/">Read the main article →</a><p class="hint">Episode titles shown here are sample text.</p></div><ol class="eps">'+list+'</ol>';
   }
   topics.forEach(function(t,i){var b=document.createElement('button');b.className='tcard';b.type='button';b.innerHTML='<span class="code">'+t.c+'</span><span class="nm">'+t.n+'</span><span class="st'+(t.s==='Current'?' now':'')+'">'+t.s+'</span>';b.onclick=function(){show(i)};shelf.appendChild(b)});
   show(0);
 
-  /* Self-check demo */
-  var S=['When something goes wrong at work or at home, my first thought is about who is responsible.','I expect a new leader, partner or manager to change how things feel.','When I picture fixing a problem, I picture replacing someone.','I notice the same problems coming back after the people involved have changed.','I look at the rules and habits around a situation only after I have judged the people in it.'];
-  var i=0,score=0,bar=document.getElementById('scbar'),st=document.getElementById('scs');
-  function step(){st.textContent=(i+1)+' / 5 · '+S[i];bar.style.width=(i/5*100)+'%'}
-  document.querySelectorAll('#sco button').forEach(function(b,v){b.onclick=function(){score+=v;i++;if(i<5)step();else done()}});
-  function done(){bar.style.width='100%';document.getElementById('scq').style.display='none';var r=document.getElementById('scr');r.style.display='block';
-    var lvl=score<=4?0:score<=9?1:2,names=['Light','Moderate','Strong'],txt=['The pattern touches your decisions only lightly. This week, notice the one place where you did expect a new person to change things.','The pattern runs in some of your decisions. This week, watch for the moment you start hoping a person will fix what the arrangement produces.','The pattern runs strongly. Before your next judgment about a person this week, write down the rules and habits around them first.'];
-    document.getElementById('scn').textContent=names[lvl];document.getElementById('sct').textContent=txt[lvl];
-    document.querySelectorAll('#scg span').forEach(function(s,k){s.classList.toggle('on',k<=lvl)})}
-  document.getElementById('scagain').onclick=function(){i=0;score=0;document.getElementById('scr').style.display='none';document.getElementById('scq').style.display='block';step()};
-  step();
+  /* Self-check: reads the Episode's approved content file (DL-02); past Episodes load into the same panel */
+  var SC=null,si=0,ans=[],scEl=document.getElementById('selfcheck');
+  var $=function(id){return document.getElementById(id)};
+  function scEsc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function scShow(focus){
+    $('scs').textContent=(si+1)+' / '+SC.statements.length+' · '+SC.statements[si].text;
+    $('scbar').style.width=(si/SC.statements.length*100)+'%';
+    [].forEach.call($('sco').children,function(b,v){b.setAttribute('aria-pressed',ans[si]===v)});
+    $('scback').disabled=si===0;if(focus)$('scs').focus({preventScroll:true});
+  }
+  function scStart(){si=0;ans=[];$('scr').style.display='none';$('scq').style.display='block';$('sctst').textContent='';$('sctbtn').disabled=false;scShow(false)}
+  function scDone(){
+    $('scbar').style.width='100%';
+    var s=ans.reduce(function(t,v,k){return t+(SC.statements[k].reverse?SC.scale.length-1-v:v)},0),b=0;
+    while(b<SC.bands.length-1&&s>SC.bands[b].max)b++;
+    var B=SC.bands[b];SC._score=s;SC._band=B.name;
+    $('scq').style.display='none';$('scr').style.display='block';
+    $('scn').textContent=B.name;$('sct').textContent=B.reading;$('sco2').textContent=B.observe;
+    $('scnext').textContent=B.next.label;$('scnext').href=B.next.url;
+    document.querySelectorAll('#scg span').forEach(function(x,k){x.classList.toggle('on',k<=b)});
+    $('sctot').hidden=!SC.submit_url;$('scn').focus({preventScroll:true});
+  }
+  function scLoad(url,label){
+    $('scs').textContent='Loading the Self-check…';$('sco').innerHTML='';
+    fetch(url).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(c){
+      SC=c;$('sc-ep').textContent='Self-check · '+(label||(c.topic_code+' · Episode '+c.episode));
+      $('sc-title').textContent=c.question||'How strongly does this pattern run in your decisions?';
+      $('sco').innerHTML=c.scale.map(function(t){return '<button type="button">'+scEsc(t)+'</button>'}).join('');
+      [].forEach.call($('sco').children,function(btn,v){btn.onclick=function(){ans[si]=v;if(si<SC.statements.length-1){si++;scShow(true)}else scDone()}});
+      $('scgl').innerHTML=c.bands.map(function(b){return '<span>'+scEsc(b.name)+'</span>'}).join('');
+      scStart();
+    }).catch(function(){$('scs').textContent='The Self-check could not load. Please refresh the page.'});
+  }
+  $('scback').onclick=function(){if(si>0){si--;scShow(true)}};
+  $('scagain').onclick=scStart;
+  $('sctbtn').onclick=function(){
+    var d=new URLSearchParams();d.append('kind','selfcheck');d.append('selfcheck',SC.topic_code+'-E'+String(SC.episode).padStart(2,'0'));
+    d.append('answers',ans.join(','));d.append('score',SC._score);d.append('band',SC._band);$('sctst').textContent='Adding…';
+    fetch(SC.submit_url,{method:'POST',mode:'no-cors',body:d}).then(function(){$('sctst').textContent='Added. Thank you.';$('sctbtn').disabled=true},function(){$('sctst').textContent='It could not be added.'});
+  };
+  window.MA_selfcheck=function(url,label){scLoad(url,label);scEl.scrollIntoView({behavior:'smooth',block:'start'})};
+  scLoad(scEl.dataset.src);
 
   /* Ashes to Arrival names */
   var N=['Vera Wang','J.K. Rowling','Boman Irani','Colonel Sanders','Henry Ford','A.R. Rahman','Dashrath Manjhi','Fauja Singh','Alan Rickman','Kiran Mazumdar-Shaw','Jack Ma','Arunima Sinha','Charlize Theron','J.R.R. Tolkien','Sourav Ganguly','Roger Federer','A.P.J. Abdul Kalam','Ratan Tata','Jamsetji Tata','B.R. Ambedkar','Lata Mangeshkar','Milkha Singh','P.V. Sindhu','Lal Bahadur Shastri','Srinivasa Ramanujan','M.S. Dhoni','Nelson Mandela','Neeraj Chopra','Paulo Coelho','Dhirubhai Ambani','Sachin Tendulkar'];
