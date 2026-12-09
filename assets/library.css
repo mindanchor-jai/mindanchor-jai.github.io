@@ -1,0 +1,42 @@
+/* Mind Anchor: library pages (Topic pages, Workbook series). Colours and fonts come from ma.css. */
+body.lib{margin:0;background:var(--ivory);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif}
+.lib *{box-sizing:border-box;min-width:0}
+.lib h1,.lib h2,.lib h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.14;margin:0;text-wrap:balance}
+.lib p{margin:0 0 .8em}
+.lib .eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--deep)}
+.lib .cover{background:var(--navy);color:var(--ivory);padding:clamp(44px,6vw,84px) max(5vw,16px) clamp(36px,4vw,60px)}
+.lib .cover .in,.lib .wrap{max-width:1100px;margin:0 auto}
+.lib .cover .eyebrow{color:var(--gold)}
+.lib .cover h1{font-size:clamp(34px,4.6vw,54px);margin:12px 0 14px;color:var(--ivory)}
+.lib .cover p{max-width:42em;opacity:.9}
+.lib .cover .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;border-top:1px solid rgba(226,184,78,.35);padding-top:20px}
+.lib .cover .links a{font-size:14px;font-weight:600;color:var(--ivory);text-decoration:none;border:1px solid rgba(226,184,78,.5);padding:8px 14px;transition:background .2s,color .2s}
+.lib .cover .links a:hover{background:var(--gold);color:var(--navy)}
+.lib .cover .links a[href^="/Forms"],.lib .cover .links a:first-child{}
+.lib .wrap{padding:clamp(36px,5vw,64px) max(5vw,16px) clamp(56px,7vw,96px)}
+.lib .feature{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;margin:10px 0 44px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:26px 28px;text-decoration:none;color:var(--ink);transition:box-shadow .25s,border-color .25s}
+.lib .feature:hover{box-shadow:0 18px 34px -24px rgba(11,18,56,.55);border-color:var(--deep)}
+.lib .feature h2{font-size:clamp(24px,2.6vw,30px);color:var(--navy);margin-bottom:8px}
+.lib .feature p{margin:0;color:var(--mute)}
+.lib .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:2px;font:600 15px Figtree,sans-serif;background:var(--navy);color:var(--ivory);text-decoration:none;white-space:nowrap}
+@media(max-width:700px){.lib .feature{grid-template-columns:1fr}}
+.lib .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.lib .count{font-size:14px;color:var(--mute)}
+.lib .count a{color:var(--navy)}
+.lib .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:760px){.lib .grid{grid-template-columns:1fr}}
+.lib .card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--line);padding:22px 24px;text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s,border-color .25s}
+.lib a.card:hover{transform:translateY(-3px);box-shadow:0 18px 34px -24px rgba(11,18,56,.55);border-color:var(--deep)}
+.lib .card .tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--deep)}
+.lib .card h3{font-size:21px;color:var(--navy)}
+.lib .card p{margin:0;color:var(--mute);font-size:15px}
+.lib .card .go{margin-top:auto;padding-top:8px;font-size:14px;font-weight:600;color:var(--navy);align-self:flex-start;border-bottom:1px solid var(--gold);text-decoration:none}
+.lib .card .two{margin-top:auto;padding-top:8px;display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
+.lib .card .sub{font-size:14px;color:var(--mute)}
+.lib .wbline{display:block;margin-top:30px;background:var(--navy);color:var(--ivory);padding:18px 24px;text-decoration:none}
+.lib .wbline b{color:var(--gold);font-weight:600}
+.lib .prevnext{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.lib .pn{display:block;border-top:1px solid var(--line);padding-top:14px;text-decoration:none;color:var(--navy);font-family:"Young Serif",Georgia,serif;font-size:19px}
+.lib .pn small{display:block;font:700 12px Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--deep);margin-bottom:4px}
+.lib .pn.r{text-align:right;grid-column:2}
+.lib .note{font-size:14px;color:var(--mute);margin-top:30px}

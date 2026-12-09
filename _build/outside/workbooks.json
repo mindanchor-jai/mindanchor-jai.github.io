@@ -1,0 +1,96 @@
+{
+ "CTEWB": {
+  "topic": "T06",
+  "lead": "A series of eight short workbooks for looking at your own moments, and seeing what you had, what showed, and what stood in between.",
+  "total": 8,
+  "workbooks": [
+   {
+    "n": 1,
+    "file": "WB W1.html",
+    "title": "What You Had, and What Became Visible",
+    "blurb": "Take one recent moment and look at the difference between having something to contribute and allowing yourself to contribute it.",
+    "time": "About 6 minutes",
+    "article": "/Articles/Confidence Through Evidence/06(01).html"
+   },
+   {
+    "n": 2,
+    "file": "WB W2.html",
+    "title": "What Stood Between Knowing and Saying",
+    "blurb": "Take one moment where you knew more than you said, and look at where the route from knowing to saying narrowed.",
+    "time": "About 6 minutes",
+    "article": "/Articles/Confidence Through Evidence/06(02).html"
+   },
+   {
+    "n": 3,
+    "file": "WB W3.html",
+    "title": "Which Came First, Confidence or Action?",
+    "blurb": "Take two moments, one where you waited to feel ready and one where you acted before you did, and compare what each left behind.",
+    "time": "About 7 minutes",
+    "article": "/Articles/Confidence Through Evidence/06(03).html"
+   },
+   {
+    "n": 4,
+    "file": "WB_W4.html",
+    "title": "From Event to Evidence",
+    "blurb": "Take one experience you got through, and look at what it shows about what you could manage.",
+    "time": "About 6 minutes",
+    "article": "/Articles/Confidence Through Evidence/06(04).html"
+   },
+   {
+    "n": 5,
+    "file": "WB W5.html",
+    "title": "One Turn of the Cycle",
+    "blurb": "Take one thing you began before you felt ready, and trace what it built, including whatever doubt stayed.",
+    "time": "About 7 minutes",
+    "article": "/Articles/Confidence Through Evidence/06(05).html"
+   },
+   {
+    "n": 6,
+    "file": "WB_W6.html",
+    "title": "Warning or Question",
+    "blurb": "Take one moment of uncertainty, and look at what you took it to mean.",
+    "time": "About 6 minutes",
+    "article": "/Articles/Confidence Through Evidence/06(06).html"
+   },
+   {
+    "n": 7,
+    "file": "WB_W7.html",
+    "title": "What Confidence Rests On",
+    "blurb": "Take one situation with an uncertain outcome, and look at what your confidence about it is built on.",
+    "time": "About 6 minutes",
+    "article": "/Articles/Confidence Through Evidence/06(07).html"
+   },
+   {
+    "n": 8,
+    "file": "WB_W8.html",
+    "title": "Accumulation, Not Replacement",
+    "blurb": "Take one part of your past you once read as a weakness, and look at what it became, without having to leave it behind.",
+    "time": "About 6 minutes",
+    "article": "/Articles/Confidence Through Evidence/06(08).html"
+   }
+  ]
+ },
+ "ORDWB": {
+  "topic": "T07",
+  "lead": "A series of seven short workbooks for telling apart a change in who holds the power from a change in how that power operates.",
+  "total": 7,
+  "workbooks": [
+   {
+    "n": 1,
+    "file": "WB W1.html",
+    "title": "Who Benefits, or What Changed",
+    "blurb": "Take one arrangement that was recently corrected, and look at what actually changed at the door.",
+    "time": "About 6 minutes",
+    "article": "/Articles/Occupant-Relationship Distinction/07(01).html"
+   },
+   {
+    "n": 2,
+    "file": "WB W2.html",
+    "title": "The Gate and the Hand on the Lock",
+    "blurb": "Take one arrangement where authority changed hands, and look at what the new hand is turning.",
+    "time": "About 5 minutes",
+    "article": "/Articles/Occupant-Relationship Distinction/07(02).html"
+   }
+  ]
+ }
+}

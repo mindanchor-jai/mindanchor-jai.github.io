@@ -1,0 +1,387 @@
+[
+ {
+  "code": "T07",
+  "name": "The Occupant–Relationship Distinction",
+  "folder": "Occupant-Relationship Distinction",
+  "status": "First run",
+  "summary": "Equality not as a transfer of authority from one group to another, but as a change in the relationship of power itself.",
+  "intro": "A series exploring equality not as a transfer of authority from one group to another, but as the dismantling of the structure of dominance itself, examining the relationship through which power is exercised rather than only who holds it.",
+  "items": [
+   {
+    "file": "07(00).html",
+    "kind": "main",
+    "group": "",
+    "title": "The Problem Was Never Who Holds the Power",
+    "desc": "The full argument, told through a hotel buffet: why genuine equality means dismantling the structure of dominance rather than transferring its authority from one group to another."
+   },
+   {
+    "file": "07(01).html",
+    "kind": "micro",
+    "group": "Distinction 01",
+    "title": "Equality Is Not the Same as Reversing Power",
+    "desc": "Why letting an excluded group take the place of those already inside may only change who benefits, without changing the rule that decided who belongs."
+   },
+   {
+    "file": "07(02).html",
+    "kind": "micro",
+    "group": "Distinction 02",
+    "title": "Changing Who Holds Power Does Not Eliminate the Hierarchy",
+    "desc": "How a hierarchy can survive a change of occupants, because the relationship between its positions, not the roster, is what defines it."
+   },
+   {
+    "file": "07(03).html",
+    "kind": "micro",
+    "group": "Distinction 03",
+    "title": "Correcting Injustice Is Not the Same as Retaliation",
+    "desc": "Why a legitimate grievance does not make every response fair, and how removing a barrier differs from imposing a new restriction on another group."
+   },
+   {
+    "file": "07(04).html",
+    "kind": "micro",
+    "group": "Distinction 04",
+    "title": "An Inequality Cannot Be Understood From One Number Alone",
+    "desc": "Why a visible gap shows that something differs but not why, and how a correction aimed at the wrong cause can create a new unfairness."
+   },
+   {
+    "file": "07(05).html",
+    "kind": "micro",
+    "group": "Distinction 05",
+    "title": "Historical Injustice Does Not Remove the Need for Individual Fairness",
+    "desc": "Why a group's history explains the need for correction without determining the responsibility of every individual who belongs to it."
+   },
+   {
+    "file": "07(06).html",
+    "kind": "micro",
+    "group": "Distinction 06",
+    "title": "Same Seat, Different Height: Why Fairness Is Not Always Identical Treatment",
+    "desc": "How identical treatment can leave real differences in place, and where levelling the table ends and tilting it the other way begins."
+   },
+   {
+    "file": "07(07).html",
+    "kind": "micro",
+    "group": "Distinction 07",
+    "title": "Equality Must Change the Relationship, Not Reverse It",
+    "desc": "How the six distinctions converge: the goal is removing the conditions that make superiority possible, not changing who occupies the position of advantage."
+   }
+  ]
+ },
+ {
+  "code": "T06",
+  "name": "Confidence Through Evidence",
+  "folder": "Confidence Through Evidence",
+  "status": "Completed",
+  "summary": "Confidence not as certainty or a trait you have beforehand, but as something built through action, reflection, learning and evidence.",
+  "intro": "A series exploring confidence not as certainty or a trait possessed beforehand, but as something gradually built through action, reflection, learning, and evidence.",
+  "items": [
+   {
+    "file": "06(00).html",
+    "kind": "main",
+    "group": "",
+    "title": "I Didn’t Start with Confidence. I Built It from the Years I Had None.",
+    "desc": "A firsthand account of confidence evolving from something imagined as necessary beforehand into something built through experience, reflection, and evidence."
+   },
+   {
+    "file": "06(01).html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "Underconfidence Restricts Action",
+    "desc": "Why low confidence can become visible through restricted behaviour, revealing a gap between what someone can do and what they allow themselves to do."
+   },
+   {
+    "file": "06(02).html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "Capability Can Exist Before Confidence",
+    "desc": "An exploration of the gap between capability and confidence, showing how ability can exist even when self-trust has not caught up."
+   },
+   {
+    "file": "06(03).html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "The Readiness Illusion",
+    "desc": "Why confidence does not always precede action, and how responsibility can create the evidence that confidence later follows."
+   },
+   {
+    "file": "06(04).html",
+    "kind": "micro",
+    "group": "Manifestation 02",
+    "title": "The Conversion of Lived Data",
+    "desc": "Why experience alone does not build confidence, and how reflection converts lived events into evidence about what a person can handle."
+   },
+   {
+    "file": "06(05).html",
+    "kind": "micro",
+    "group": "Manifestation 02",
+    "title": "Action Can Become the Source of Confidence",
+    "desc": "How action becomes evidence, showing that some of the confidence a person waits for is built by beginning."
+   },
+   {
+    "file": "06(06).html",
+    "kind": "micro",
+    "group": "Manifestation 02",
+    "title": "Uncertainty as Question, Not Warning",
+    "desc": "How uncertainty changes meaning when it stops demanding retreat and becomes information about what remains unknown."
+   },
+   {
+    "file": "06(07).html",
+    "kind": "micro",
+    "group": "Manifestation 03",
+    "title": "Confidence Is Evidence, Not Certainty",
+    "desc": "How experience can replace the need for certainty with evidence that a person can handle, learn from, and recover from what happens."
+   },
+   {
+    "file": "06(08).html",
+    "kind": "micro",
+    "group": "Manifestation 03",
+    "title": "Development Accumulates Without Becoming a Different Person",
+    "desc": "How the past can become construction material for confidence, allowing development to accumulate without requiring the earlier self to disappear."
+   }
+  ]
+ },
+ {
+  "code": "T05",
+  "name": "The Catalyst–Cause Distinction",
+  "folder": "Catalyst–Cause Distinction",
+  "status": "Completed",
+  "summary": "Telling a catalyst from a complete cause, and where influence ends, agency begins, and responsibility belongs.",
+  "intro": "A diagnostic framework for distinguishing catalysts from complete causes, clarifying how influence, agency, responsibility, and underlying conditions shape what follows.",
+  "items": [
+   {
+    "file": "05(00).html",
+    "kind": "main",
+    "group": "",
+    "title": "The Catalyst Is Not the Cause",
+    "desc": "How distinguishing catalyst from complete cause reveals where influence ends, agency begins, and responsibility should remain precisely bounded."
+   },
+   {
+    "file": "05(01).html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "The Magnitude Mismatch",
+    "desc": "A first diagnostic look at disproportionate reactions, showing why the size of a response can reveal what the visible trigger cannot explain."
+   },
+   {
+    "file": "05(02).html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "Triggers Release, They Do Not Create",
+    "desc": "A deeper examination of stored tension, showing how a trigger releases energy already present rather than generating the reaction itself."
+   },
+   {
+    "file": "05(03).html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "Why Banning the Spark Leaves the Fire",
+    "desc": "Why fixing the visible trigger does not resolve the underlying problem, allowing the same tension to reappear through a different spark."
+   }
+  ]
+ },
+ {
+  "code": "T04",
+  "name": "The Arrival Myth",
+  "folder": "The Arrival Myth",
+  "status": "Completed",
+  "summary": "Why the pursuit of happiness makes it disappear the moment you believe you have arrived, and what avoiding pain quietly costs.",
+  "intro": "A psychological operating system exposing why the pursuit of happiness guarantees its disappearance the moment you believe you've arrived.",
+  "items": [
+   {
+    "file": "MainArticle.html",
+    "kind": "main",
+    "group": "",
+    "title": "The Arrival Myth",
+    "desc": "The hidden architecture of why avoiding pain quietly costs you the life you were trying to protect."
+   },
+   {
+    "file": "Article1.html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "The When-Then Script",
+    "desc": "The hidden architecture of why your happiness keeps getting postponed into a future that never arrives."
+   },
+   {
+    "file": "Article2.html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "Why the Model Keeps Getting Confirmed",
+    "desc": "The hidden architecture of how your mind unconsciously collects evidence to protect the story it already believes."
+   },
+   {
+    "file": "Article3.html",
+    "kind": "micro",
+    "group": "Manifestation 02",
+    "title": "The Disproportion Signal",
+    "desc": "The hidden architecture of why outsized emotional reactions usually point to unfinished internal conflicts."
+   },
+   {
+    "file": "Article4.html",
+    "kind": "micro",
+    "group": "Manifestation 02",
+    "title": "The Cost of Borrowed Stability",
+    "desc": "The hidden architecture of how depending on external certainty quietly weakens your ability to stand on your own."
+   },
+   {
+    "file": "Article5.html",
+    "kind": "micro",
+    "group": "Manifestation 03",
+    "title": "Steadiness Is Not Found, It’s Built",
+    "desc": "The hidden architecture of why lasting stability is created through repeated choices, not discovered in perfect circumstances."
+   },
+   {
+    "file": "Article6.html",
+    "kind": "micro",
+    "group": "Manifestation 03",
+    "title": "Using Instability as Training, Not Threat",
+    "desc": "The hidden architecture of how uncertainty becomes an advantage when you stop treating it as something to escape."
+   },
+   {
+    "file": "Article7.html",
+    "kind": "micro",
+    "group": "Manifestation 04",
+    "title": "You Cannot Model What You Haven’t Built",
+    "desc": "The hidden architecture of why you cannot lead others into a reality you have never constructed within yourself."
+   },
+   {
+    "file": "Article8.html",
+    "kind": "micro",
+    "group": "Manifestation 04",
+    "title": "Composure Is a Structure, Not a Mood",
+    "desc": "The hidden architecture of why calm is not an emotion you wait for, but a system you deliberately build."
+   }
+  ]
+ },
+ {
+  "code": "T03",
+  "name": "The Proximity OS",
+  "folder": "Anger Series",
+  "status": "Completed",
+  "summary": "How anger, avoidance, ego and emotional proximity silently distort judgment, leadership, relationships and strategy.",
+  "intro": "A psychological operating system tracing how anger, avoidance, ego, emotional proximity, and unconscious reactions silently distort judgment, leadership, relationships, and strategic behavior.",
+  "items": [
+   {
+    "file": "MainArticle.html",
+    "kind": "main",
+    "group": "",
+    "title": "The Architecture of Emotional Decision Contamination",
+    "desc": "The hidden architecture of how anger corrupts the decisions you believe you are making for yourself."
+   },
+   {
+    "file": "Article1.html",
+    "kind": "micro",
+    "group": "Manifestation 01",
+    "title": "The Geometry of Avoidance",
+    "desc": "You are not choosing a seat. You are fleeing a feeling."
+   },
+   {
+    "file": "Article2.html",
+    "kind": "micro",
+    "group": "Manifestation 02",
+    "title": "The Invoice for Distance",
+    "desc": "Silence compounds interest internally long before reality sends the bill."
+   },
+   {
+    "file": "Article3.html",
+    "kind": "micro",
+    "group": "Manifestation 03",
+    "title": "The Ghost Architect",
+    "desc": "If every movement is reaction, the wound is still designing your direction."
+   },
+   {
+    "file": "Article4.html",
+    "kind": "micro",
+    "group": "Manifestation 04",
+    "title": "The Virtue Camouflage",
+    "desc": "Avoidance becomes dangerous when fear learns the language of wisdom, healing, and integrity."
+   },
+   {
+    "file": "Article5.html",
+    "kind": "micro",
+    "group": "Manifestation 05",
+    "title": "The Shadow OS",
+    "desc": "Organizations often mirror the unresolved emotional architecture of their leaders."
+   },
+   {
+    "file": "Article6.html",
+    "kind": "micro",
+    "group": "Manifestation 06",
+    "title": "The Decoupled Mind",
+    "desc": "Emotions are allowed to exist. They simply are not allowed to drive the decision."
+   },
+   {
+    "file": "Article7.html",
+    "kind": "micro",
+    "group": "Manifestation 07",
+    "title": "The Unprovokable Leader",
+    "desc": "The person who cannot be emotionally manipulated becomes strategically difficult to control."
+   },
+   {
+    "file": "Article8.html",
+    "kind": "micro",
+    "group": "Manifestation 08",
+    "title": "Building the Immunity",
+    "desc": "Mature systems should not depend on emotionally perfect people to function correctly."
+   }
+  ]
+ },
+ {
+  "code": "T02",
+  "name": "The Identity that was Edited",
+  "folder": "The Identity That Was Edited",
+  "status": "Completed",
+  "summary": "How culture, education, language and memory were not simply erased, but renamed, reframed and redesigned.",
+  "intro": "A civilizational identity series exploring how culture, education, language, and memory were not simply erased — but renamed, reframed, and psychologically redesigned.",
+  "items": [
+   {
+    "file": "MainArticle.html",
+    "kind": "main",
+    "group": "",
+    "title": "The Identity That Was Edited",
+    "desc": "The central essay on how identity was not simply lost, but consciously reframed."
+   },
+   {
+    "file": "Article1.html",
+    "kind": "micro",
+    "group": "",
+    "title": "You Didn't Lose Your Identity. It Was Redesigned.",
+    "desc": "You did not lose it. It was redesigned through education, language, and memory."
+   },
+   {
+    "file": "Article2.html",
+    "kind": "micro",
+    "group": "",
+    "title": "The Day Learning Stopped Being Understanding",
+    "desc": "When education shifted from comprehension to repetition, identity began changing quietly."
+   },
+   {
+    "file": "Article3.html",
+    "kind": "micro",
+    "group": "",
+    "title": "It Wasn't Erased. It Was Renamed.",
+    "desc": "The old knowledge survived, but often under borrowed names and foreign validation."
+   },
+   {
+    "file": "Article4.html",
+    "kind": "micro",
+    "group": "",
+    "title": "The Colonization That Stayed After Independence",
+    "desc": "Long after independence, the deeper psychological architecture continued operating."
+   },
+   {
+    "file": "Article5.html",
+    "kind": "micro",
+    "group": "",
+    "title": "You Don't Need to Go Back. You Need to Integrate.",
+    "desc": "Return is nostalgia. Reclamation is the conscious rebuilding of civilizational confidence."
+   }
+  ]
+ },
+ {
+  "code": "T01",
+  "name": "Cost of Greatness",
+  "folder": "",
+  "page": "Greatness.html",
+  "status": "Completed",
+  "summary": "A map of how people relate to greatness, and why so many chase power instead of earning it.",
+  "intro": "",
+  "items": []
+ }
+]
