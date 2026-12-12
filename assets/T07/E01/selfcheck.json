@@ -1,0 +1,63 @@
+{
+ "topic_code": "T07",
+ "topic_name": "The Repetition–Commitment Distinction",
+ "episode": 1,
+ "title": "One Missed Day",
+ "question": "How strongly does this pattern run in your decisions?",
+ "scale": [
+  "Rarely",
+  "Sometimes",
+  "Often",
+  "Almost always"
+ ],
+ "statements": [
+  {
+   "text": "When I miss a day of a routine I chose for myself, I find it hard to start again the next day."
+  },
+  {
+   "text": "When a run of days breaks, the routine stops feeling worth continuing, even though nothing else about it has changed."
+  },
+  {
+   "text": "After a single missed day, I tell myself something like \"that's that, then\" about the routine."
+  },
+  {
+   "text": "In the past few months, I have let something I chose for myself stop after one gap in it."
+  },
+  {
+   "text": "When I miss a day, I treat it as one day out and carry on with the routine the next day.",
+   "reverse": true
+  }
+ ],
+ "bands": [
+  {
+   "name": "Runs lightly",
+   "max": 4,
+   "reading": "Your answers suggest that a missed day mostly stays a missed day for you. The gap is noticed, and the routine usually carries on after it. This is a reading of a few recent moments, not a fixed trait, and it can vary with the routine and the week.",
+   "observe": "This week, if you miss something small that you meant to do, notice what you do the following day, and whether any sentence about the miss came to mind before you did it.",
+   "next": {
+    "label": "Read Anchored Intelligence, the weekly newsletter",
+    "url": "/Newsletters/"
+   }
+  },
+  {
+   "name": "Runs at times",
+   "max": 9,
+   "reading": "Your answers suggest that a missed day sometimes stays a single event and sometimes gets read as the end of the routine. Which way it goes may depend on the routine, the count you were keeping, or what you told yourself on the day after.",
+   "observe": "This week, the next time you miss something small, catch the first sentence that comes to mind about what the miss means, before you decide anything else.",
+   "next": {
+    "label": "Read the Episode: One Missed Day",
+    "url": "/Articles/Repetition-Commitment%20Distinction/07(01).html"
+   }
+  },
+  {
+   "name": "Runs strongly",
+   "max": 15,
+   "reading": "Your answers suggest that, in recent weeks, a missed day has often been taken as a sign that the routine is over. For a simple daily routine, one study found that a single missed opportunity did little to the habit being built. Mind Anchor's view, which still needs testing, is that the meaning given to the gap often does more to end a routine than the gap itself.",
+   "observe": "This week, when you miss something small, write down two things separately: what actually happened that day, and what you concluded from it. Then notice which of the two shapes the following day.",
+   "next": {
+    "label": "Open this week's Workbook",
+    "url": "/Forms/T07/E01/workbook/"
+   }
+  }
+ ]
+}
