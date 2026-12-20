@@ -1,0 +1,17 @@
+{
+  "topic_code": "T07", "topic_name": "Repetition-Commitment Distinction", "episode": 2, "title": "A Changed Route",
+  "question": "How strongly does this pattern run in your decisions?",
+  "scale": ["Rarely", "Sometimes", "Often", "Almost always"],
+  "statements": [
+    {"text": "When I can no longer do something the way I started, it feels as if I have given up on the thing itself."},
+    {"text": "When someone asks whether I have given up on something I now do differently, I am not sure how to answer."},
+    {"text": "When my usual routine for something stops fitting my week, I stop the pursuit rather than find another way to do it."},
+    {"text": "I judge whether I am still committed to something by whether I am still doing it the way I first did."},
+    {"text": "When the way I do something changes, I ask myself separately whether the goal itself still matters to me.", "reverse": true}
+  ],
+  "bands": [
+    {"name": "Runs lightly", "max": 4, "reading": "Your answers suggest that when a routine changes, you mostly keep the goal and the method apart. A new way of doing something is usually read as a new way, not as an ending. This reflects a few recent moments, not a fixed trait, and it can shift with the pursuit and the season.", "observe": "This week, if a routine of yours changes shape, notice whether anyone, including you, describes the change as giving up, and what the goal question would answer on its own.", "next": {"label": "Read Anchored Intelligence, the weekly newsletter", "url": "/Newsletters/"}},
+    {"name": "Runs at times", "max": 9, "reading": "Your answers suggest that a change of method is sometimes read as a change of goal. In some pursuits the two stay separate; in others, when the old routine stops, the whole pursuit starts to feel finished, even if the aim has not changed.", "observe": "This week, when a routine changes or someone asks if you have stopped something, split the question in two: is the method the same, and is the goal still there? Notice which question you had been answering.", "next": {"label": "Read the Episode: A Changed Route", "url": "/Articles/Repetition-Commitment%20Distinction/07(02).html"}},
+    {"name": "Runs strongly", "max": 15, "reading": "Your answers suggest that, recently, the way you do something has often stood in for whether you are still pursuing it, so a change of routine has tended to feel like an ending. Mind Anchor's view, which still needs testing, is that a change of method and an abandonment look the same from outside, and that asking the goal question on its own often gives a clearer answer. Asked honestly, it can also come back with a no, and that is a real answer too.", "observe": "This week, pick one pursuit whose routine has changed or stopped. Write down two answers separately: what happened to the method, and whether the goal is still alive. Notice whether the two answers match.", "next": {"label": "Open this week's Workbook", "url": "/Forms/T07/E02/workbook/"}}
+  ]
+}
