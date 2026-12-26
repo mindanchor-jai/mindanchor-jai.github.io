@@ -1,0 +1,17 @@
+{
+  "topic_code": "T07", "topic_name": "Repetition-Commitment Distinction", "episode": 3, "title": "Two Reasons to Switch",
+  "question": "How strongly does this pattern run in your decisions?",
+  "scale": ["Rarely", "Sometimes", "Often", "Almost always"],
+  "statements": [
+    {"text": "When a project I chose has turned into the same list of tasks each week, I start thinking about other things I could do instead."},
+    {"text": "Once I feel like changing course, I can list several good reasons for it within a few days."},
+    {"text": "In recent months, I have moved on to a new idea soon after the one I was working on stopped feeling exciting."},
+    {"text": "When my case for switching feels convincing, I take that as a sign the switch is right."},
+    {"text": "Before changing course, I check whether my reasons are about the method itself or about how the work has come to feel.", "reverse": true}
+  ],
+  "bands": [
+    {"name": "Runs lightly", "max": 4, "reading": "Your answers suggest that when you feel the pull to change course, you mostly look at what the pull is about before acting on it. A strong case for switching is weighed, not simply followed. This reflects a few recent moments, not a fixed trait, and it can vary with the project and the week.", "observe": "This week, if a new idea pulls at you, notice which of your reasons came first: the wish to switch, or something you learned about how the current work is being done.", "next": {"label": "Read Anchored Intelligence, the weekly newsletter", "url": "/Newsletters/"}},
+    {"name": "Runs at times", "max": 9, "reading": "Your answers suggest that the urge to switch is sometimes sorted and sometimes taken at face value. In some projects you look at what the reasons are about; in others, once the work goes flat and something new appears, the case for leaving seems to settle the matter on its own.", "observe": "This week, when you feel like dropping or changing something, write down your main reasons and mark each one: is it about the method, or about how the work has come to feel? Both are real information. Notice which kind is doing most of the work.", "next": {"label": "Read the Episode: Two Reasons to Switch", "url": "/Articles/Repetition-Commitment%20Distinction/07(03).html"}},
+    {"name": "Runs strongly", "max": 15, "reading": "Your answers suggest that, recently, the wish to change course has often arrived with its reasons already attached, and the strength of those reasons has been taken as the answer. Research on motivated reasoning describes how what we want to conclude can shape the case we build for it. Mind Anchor's view, which still needs testing, is that the urge may be reporting a failing method or a loss of value in the work, both worth hearing, and that how convincing the case feels does not show which.", "observe": "This week, take one change you made or are considering. List the reasons, then ask of each: would it still hold if the new option felt as ordinary as the current one? Notice what remains.", "next": {"label": "Open this week's Workbook", "url": "/Forms/T07/E03/workbook/"}}
+  ]
+}
